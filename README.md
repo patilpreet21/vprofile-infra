@@ -298,6 +298,16 @@ Confirm the operation when prompted.
 - Check for resources created outside Terraform, such as additional Kubernetes resources or load balancers.
 - The S3 backend bucket is separate from the infrastructure managed by this configuration and should not be assumed to be deleted by `terraform destroy`.
 
+## Related Project Repositories
+
+This application is part of a broader AWS DevOps implementation.
+
+| Repository | Purpose |
+|---|---|
+| [vprofile-app](https://github.com/patilpreet21/vprofile-app) | Application source code and CI/CD pipeline |
+| [vprofile-infra](https://github.com/patilpreet21/vprofile-infra) | AWS infrastructure provisioning using Terraform |
+| [vprofile-helm](https://github.com/patilpreet21/vprofile-helm)  | Helm charts and Kubernetes deployment configuration |
+
 ## Security Considerations
 
 - Never commit AWS access keys, secret keys, or other credentials.
@@ -330,6 +340,7 @@ Through this project, I gained practical experience with:
 AWS DevOps Engineer | Terraform | AWS | Kubernetes | CI/CD
 
 GitHub: [patilpreet21](https://github.com/patilpreet21)
+LinkedIn: [Preet Patil](www.linkedin.com/in/preet-patil)
 
 ---
 
