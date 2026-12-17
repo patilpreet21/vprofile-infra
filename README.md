@@ -339,8 +339,9 @@ Through this project, I gained practical experience with:
 
 AWS DevOps Engineer | Terraform | AWS | Kubernetes | CI/CD
 
-GitHub: [patilpreet21](https://github.com/patilpreet21)
-LinkedIn: [Preet Patil](https://www.linkedin.com/in/preet-patil/)
+**[GitHub: patilpreet21](https://github.com/patilpreet21)**
+
+**[LinkedIn: Preet Patil](https://www.linkedin.com/in/preet-patil/)**
 
 ---
 
